@@ -1,8 +1,12 @@
 Install prerequisites as described here [link]
 
+
 Prepare neptus
 
+git clone ttk22 branch
+
 Prepare DUNE [link]
+
 
 IMC binding
 
