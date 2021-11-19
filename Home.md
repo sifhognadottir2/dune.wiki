@@ -25,4 +25,4 @@ Refer to the wiki of Neptus on how to install and run Neptus [here](https://gith
 2. open a second terminal and start dune: `cd workspace/dune/build && ./dune -c lauv-noptilus-2 -p Simulation`
 3. open a third terminal and run the test program `cd workspace/dune/build && ./testExpandingSquare 127.0.0.1 6002 27`
 
-In the testExpandingSquare.cpp-file, the fields of the ExpandingSquare IMC-message can be modified in other to modify the maneuver in the test run. See the IMC.xml file [here](https://github.com/sifhognadottir2/imc) to see the fields of the message that can be set. 
+In the testExpandingSquare.cpp-file, the fields of the ExpandingSquare IMC-message can be modified in other to modify the maneuver in the test run. See the IMC.xml file [here](https://github.com/sifhognadottir2/imc) to see the fields of the message that can be set (switch to branch `feature/ttk22-expanding-square`). Remember to make the file again as showed above. 
