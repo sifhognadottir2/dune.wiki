@@ -10,7 +10,7 @@ This fork has a branch named feature/ttk22-expanding-square. In this branch a Ma
 2. clone the repository: ` git clone git@github.com:sifhognadottir2/dune.git .`
 3. switch to the correct branch: `git checkout feature/ttk22-expanding-square`
 
-### Make DUNE
+### Compile DUNE
 1. move to the build-folder: `cd ../build`
 2. run `cmake ../source`
 3. run `make` to compile DUNE
