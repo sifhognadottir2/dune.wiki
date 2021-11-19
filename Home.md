@@ -7,13 +7,13 @@ This fork has a branch named feature/ttk22-expanding-square. In this branch a Ma
  
 ### Clone this repository
 1. enter the source folder of DUNE: `cd workspace/dune/source`
-2. clone: ` git clone git@github.com:sifhognadottir2/dune.git .`
+2. clone the repository: ` git clone git@github.com:sifhognadottir2/dune.git .`
 3. switch to the correct branch: `git checkout feature/ttk22-expanding-square`
 
 ### Make DUNE
 1. move to the build-folder: `cd ../build`
 2. run `cmake ../source`
-3. run `make`
+3. run `make` to compile DUNE
 4. run `make testExpandingSquare` to make the maneuver test program
 
 ### Neptus
