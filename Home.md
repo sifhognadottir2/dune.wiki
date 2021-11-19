@@ -3,7 +3,7 @@ This fork has a branch named feature/ttk22-expanding-square. In this branch a Ma
 ### Prepare your environment
 0. install prerequisites: `apt-get install cmake git g++ make python doxygen` 
 1. open a terminal and run `mkdir -p workspace/dune/build && mkdir workspace/dune/source`
-2. also make a folder for Neptus by running `mkdir neptus`
+2. make a folder for Neptus by running `mkdir neptus`
  
 ### Clone this repository
 1. enter the source folder of DUNE: `cd workspace/dune/source`
