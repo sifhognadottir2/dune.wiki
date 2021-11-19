@@ -1,4 +1,4 @@
-This fork has a branch named feature/ttk22-expanding-square. In this branch a Maneuver called ExpandingSquare has been implemented to DUNE. In order to run the code follow the given instructions below.
+This fork has a branch named feature/ttk22-expanding-square. In this branch a Maneuver called ExpandingSquare has been implemented to DUNE. In order to run the code, follow the given instructions below.
 
 ### Prepare your environment
 0. install prerequisites: `apt-get install cmake git g++ make python doxygen` 
